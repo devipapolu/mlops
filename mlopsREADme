@@ -1,0 +1,77 @@
+🔹 PHASE 1: ML + MLOps FOUNDATION (Day 1–10)
+
+Day 1 – What is AI / ML / DL / MLOps (Real production view)
+Day 2 – Why ML fails in production (Real company failures)
+Day 3 – ML lifecycle vs Software lifecycle
+Day 4 – Data lifecycle (collection → validation → storage)
+Day 5 – Feature engineering in real systems
+Day 6 – Model training workflow (end-to-end)
+Day 7 – Evaluation metrics (business perspective)
+Day 8 – Overfitting, underfitting & model decay
+Day 9 – Batch vs Real-time ML systems
+Day 10 – Mini architecture diagram (end-to-end ML system)
+
+🔹 PHASE 2: GIT + EXPERIMENT MANAGEMENT (Day 11–20)
+
+Day 11 – Git for ML projects (branching strategy)
+Day 12 – ML experiment problem (why notebooks fail)
+Day 13 – Introduction to MLflow
+Day 14 – MLflow Tracking (metrics, params, artifacts)
+Day 15 – MLflow UI + real example
+Day 16 – Model registry (staging → production)
+Day 17 – Versioning models properly
+Day 18 – Reproducibility in ML
+Day 19 – Environment issues in ML
+Day 20 – Real-world MLflow pipeline
+
+🔹 PHASE 3: DATA VERSIONING + PIPELINES (Day 21–30)
+
+Day 21 – Why data versioning is critical
+Day 22 – DVC introduction
+Day 23 – DVC with Git
+Day 24 – Data pipelines concept
+Day 25 – Feature pipelines
+Day 26 – Training pipelines
+Day 27 – Evaluation pipelines
+Day 28 – End-to-end pipeline with DVC
+Day 29 – Failure handling in pipelines
+Day 30 – Pipeline architecture diagram
+
+🔹 PHASE 4: DOCKER + CI/CD FOR ML (Day 31–40)
+
+Day 31 – Docker fundamentals (ML perspective)
+Day 32 – Dockerfile for ML model
+Day 33 – Containerizing ML apps
+Day 34 – CI/CD basics (DevOps → MLOps)
+Day 35 – GitHub Actions for ML
+Day 36 – Auto training pipeline
+Day 37 – Auto testing model
+Day 38 – Auto deployment pipeline
+Day 39 – Rollback strategies
+Day 40 – Full CI/CD ML pipeline
+
+🔹 PHASE 5: MODEL SERVING + MONITORING (Day 41–50)
+
+Day 41 – Model serving basics
+Day 42 – REST API using FastAPI
+Day 43 – Real-time prediction service
+Day 44 – Batch prediction systems
+Day 45 – Logging predictions
+Day 46 – Monitoring metrics
+Day 47 – Data drift
+Day 48 – Concept drift
+Day 49 – Alerts & retraining triggers
+Day 50 – Monitoring architecture
+
+🔹 PHASE 6: CLOUD + KUBERNETES + REAL PROJECT (Day 51–60)
+
+Day 51 – Cloud basics (AWS for MLOps)
+Day 52 – EC2 + storage design
+Day 53 – Docker on cloud
+Day 54 – Kubernetes basics
+Day 55 – Deploy ML model on K8s
+Day 56 – Scaling ML services
+Day 57 – Security in MLOps
+Day 58 – END-TO-END REAL PROJECT
+Day 59 – Interview explanation (system design)
+Day 60 – Resume + architecture + mock interview
